@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffc4dc">
+<title>Happy Birthday Simran 🎀</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div id="sky" aria-hidden="true"></div>
+<button id="music" aria-label="Play or pause music" title="Music">♪</button>
+
+<nav id="nav">
+  <a href="#home">🏠<small>Home</small></a>
+  <a href="#countdown">⏳<small>Countdown</small></a>
+  <a href="#letter">💌<small>Letter</small></a>
+  <a href="#gallery">📸<small>Photos</small></a>
+  <a href="#surprise">🎁<small>Surprise</small></a>
+</nav>
+
+<header id="home" class="sec hero">
+  <div class="crown">👑</div>
+  <h1><span>HAPPY BIRTHDAY</span><em>SIMRAN!</em></h1>
+  <p class="sub">Our Princess's Special Day ♡</p>
+  <div class="cake" aria-hidden="true">
+    <div class="flames"><i></i><i></i><i></i></div>
+    <div class="cn"><b></b><b></b><b></b></div>
+    <div class="t3"></div><div class="t2"></div><div class="t1"></div><div class="plate"></div>
+  </div>
+  <a href="#countdown" class="btn" id="open">Open Your Surprise 🎀</a>
+</header>
+
+<section id="countdown" class="sec rv">
+  <h2>Counting Down To <br>Her Big Day</h2>
+  <p class="sub" id="cdText">27 December ♡</p>
+  <div class="cd">
+    <div><b id="d">00</b><span>Days</span></div>
+    <div><b id="h">00</b><span>Hours</span></div>
+    <div><b id="m">00</b><span>Minutes</span></div>
+    <div><b id="s">00</b><span>Seconds</span></div>
+  </div>
+</section>
+
+<section id="letter" class="sec rv">
+  <h2>A Letter For You</h2>
+  <p class="sub" id="lhint">Tap the envelope 💌</p>
+  <div class="env" id="env" role="button" tabindex="0" aria-label="Open the letter">
+    <div class="flap"></div>
+    <div class="paper">
+      <h3>Dear Simran,</h3>
+      <p>You are one of the most precious gifts in my life. May your life always be filled with happiness, love, success and beautiful memories.</p>
+      <p>No matter how much we fight, you will always be my favourite sister. Keep smiling and shining forever.</p>
+      <p class="sg">With Lots of Love,<br>Your Brother ❤️</p>
+    </div>
+    <div class="front">💌</div>
+  </div>
+</section>
+
+<section id="gallery" class="sec rv">
+  <h2>Our Memories</h2>
+  <p class="sub">Tap any photo to see it full screen 📸</p>
+  <div class="slider">
+    <button class="arr" id="prev" aria-label="Previous">‹</button>
+    <div id="slide" class="slide"></div>
+    <button class="arr" id="next" aria-label="Next">›</button>
+  </div>
+  <div id="dots" class="dots"></div>
+  <div id="grid" class="grid"></div>
+  <label class="btn alt">📷 Add Photos
+    <input type="file" id="up" accept="image/*" multiple hidden>
+  </label>
+  <p class="note">Photos added here show only on this device. To keep them forever, see README.</p>
+</section>
+
+<section id="surprise" class="sec rv">
+  <h2>One Last Surprise</h2>
+  <p class="sub" id="gh">Tap the gift 🎁</p>
+  <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+    <div class="lid"><i></i></div>
+    <div class="box"><i></i></div>
+    <div class="glow"></div>
+  </div>
+  <div class="gmsg" id="gmsg">
+    <h3>Happy Birthday, Princess Simran! 👑</h3>
+    <p>Today is all about you, my ladli behen. May every wish you make today come true, and may you always be as happy as you make everyone around you.</p>
+    <p>I love you more than I ever say. 💗</p>
+    <button class="btn" id="again">Celebrate Again 🎉</button>
+  </div>
+</section>
+
+<footer>Made with love by your brother ♡</footer>
+
+<div id="lb" class="lb" aria-hidden="true">
+  <button id="lbx" aria-label="Close">✕</button>
+  <button class="arr" id="lbp">‹</button>
+  <img id="lbi" alt="">
+  <button class="arr" id="lbn">›</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
